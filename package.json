@@ -1,0 +1,33 @@
+{
+  "name": "rust-admin-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev --name init"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.0",
+    "@fastify/helmet": "^13.0.0",
+    "@fastify/rate-limit": "^10.0.0",
+    "@fastify/websocket": "^11.0.0",
+    "@prisma/client": "^6.1.0",
+    "dotenv": "^16.4.0",
+    "fastify": "^5.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "openid-client": "^6.0.0",
+    "ws": "^8.18.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^22.16.5",
+    "@types/ws": "^8.18.0",
+    "prisma": "^6.1.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.3"
+  }
+}
